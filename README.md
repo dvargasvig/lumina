@@ -2,7 +2,7 @@
 
 Sitio web de Lumina Atelier: cortinas de diseño y control de la luz en Medellín y Área Metropolitana.
 
-Sitio estático (HTML + CSS), publicado con GitHub Pages en el dominio `luminatelier.co` (archivo `CNAME`).
+Sitio estático (HTML + CSS), publicado con GitHub Pages. Mientras se conecta el dominio, se ve en https://dvargasvig.github.io/lumina/ (para conectar luminatelier.co, agregar el archivo `CNAME` con el dominio).
 
 - `index.html`: página principal
 - `assets/img/`: logo, favicon y fotos
